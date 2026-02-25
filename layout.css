@@ -1,0 +1,259 @@
+/************Reset**************/
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+Img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+header {
+  position: sticky;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 15px;
+  background-color: #f8efe4;
+  border-bottom: black solid 2px;
+  box-shadow: 0 10px 10px rgba(0, 0, 0, 0.1);
+  z-index: 1000;
+}
+
+/********menu***********/
+
+@media (min-width: 840px) {
+  header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+
+    background-color: #f8efe4;
+    border-bottom: black 2px solid;
+    box-shadow: none;
+
+    /* key part */
+    position: sticky;
+    display: flex;
+    align-items: center;
+    padding: 18px 30px;
+  }
+
+  /* Make nav take full width so it can push left/right */
+  nav {
+    flex: 1;
+    display: flex;
+    align-items: center;
+  }
+
+  /* Menu is a flex row and stretches full width */
+  .menu {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    list-style: none;
+    margin: 0;
+    padding: 25px;
+    gap: 18px;
+  }
+
+  /* Push the LAST menu item (Kontakt mig) to the far right */
+  .menu li:last-child {
+    margin-left: auto;
+  }
+
+  /* Center the logo in the header (true center) */
+  .logo {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+  }
+
+  .logo img {
+    width: auto;
+    height: 100px;
+    display: block;
+  }
+
+  .menu a {
+    display: block;
+    padding: 10px 10px;
+    color: black;
+    text-decoration: none;
+    transition: color 0.3s;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 400;
+    font-size: 1.5rem;
+    -webkit-text-stroke: 0.5px black;
+  }
+
+  .menu a:hover {
+    background-color: #fcbc32; /* example brand color */
+    color: black;
+    transform: scale(1.05);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+  }
+
+  /* Style the last link like a button (Kontakt mig) */
+  .menu li:last-child a {
+    background-color: #fcbc32; /* example brand color */
+    color: black;
+    padding: 12px 18px;
+    -webkit-text-stroke: 0;
+  }
+
+  .menu li:last-child a:hover {
+    background-color: #fcbc32; /* example brand color */
+    color: black;
+    transform: scale(1.05);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+  }
+
+  body {
+    background-color: antiquewhite;
+  }
+
+  .category_list_container {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 20px;
+    font-size: 20px;
+    font-family: "Anton SC", sans-serif;
+    cursor: pointer;
+    text-align: center;
+    color: white;
+    margin: 20px;
+    margin-top: 20rem;
+  }
+
+  a {
+    color: inherit; /* Takes the color of parent element */
+    text-decoration: none; /* Removes underline */
+  }
+
+  .category {
+    background-color: grey;
+    padding: 10px;
+    color: inherit;
+    text-decoration: none;
+    transition: 0.3s ease; /* smooth animation */
+  }
+
+  .category:hover {
+    background-color: #fcbc32; /* example brand color */
+    color: black;
+    transform: scale(1.05);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+  }
+
+  /*********produktliste********/
+
+  .produktliste {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    gap: 20px;
+    font-size: 15px;
+    font-family: "Anton SC", sans-serif;
+    cursor: pointer;
+    text-align: center;
+    color: black;
+    margin: 20px;
+    margin-top: 10rem;
+    margin-bottom: 10rem;
+  }
+
+  .produktliste img {
+    stroke-width: 10px black;
+  }
+
+  h2 {
+    color: grey;
+  }
+}
+
+.image-container {
+  position: relative; /* makes this the reference */
+}
+
+.image-text {
+  position: absolute;
+  top: 10px; /* distance from top */
+  right: 10px; /* distance from right */
+  color: white;
+  font-weight: bold;
+  background: rgba(0, 0, 0, 0.6);
+  padding: 5px 10px;
+  border-radius: 5px;
+}
+
+/*******produkt********/
+
+.produkt {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  margin-top: 5rem;
+}
+
+.produkt h2 {
+  color: black;
+}
+
+.produkt h3 {
+  color: grey;
+}
+
+.produkt h1,
+h2,
+h3 {
+  margin-bottom: 10px;
+}
+
+.produkt img {
+  size-adjust: inherit;
+  width: 70%;
+  margin-left: 10rem;
+  margin-bottom: 2rem;
+}
+
+.select_size {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 20px;
+  font-size: 20px;
+  font-family: "Anton SC", sans-serif;
+  cursor: pointer;
+  text-align: center;
+  align-items: center;
+  color: white;
+  margin-top: 1rem;
+  margin-right: 20rem;
+}
+
+a {
+  color: inherit; /* Takes the color of parent element */
+  text-decoration: none; /* Removes underline */
+}
+
+.size {
+  background-color: grey;
+  padding: 8px;
+  color: inherit;
+  text-decoration: none;
+  transition: 0.3s ease; /* smooth animation */
+}
+
+.select_2 {
+  margin-top: 5rem;
+}
+
+.size:hover {
+  background-color: #fcbc32; /* example brand color */
+  color: black;
+  transform: scale(1.05);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+}
