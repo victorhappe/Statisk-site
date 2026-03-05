@@ -24,6 +24,8 @@ function show(data) {
                 <h3>${data.basecolour}</h3>
                 <h2>Inventory Number</h2>
                 <h3>${data.relid}</h3>
+                <h2>Price:</h2>
+                <h3>${data.price} kr.</h3>
                 <div>
                 
                 <H2 class="select_2">Select Size</H2>

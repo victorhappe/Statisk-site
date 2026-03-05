@@ -127,7 +127,7 @@ header {
     text-align: center;
     color: white;
     margin: 20px;
-    margin-top: 20rem;
+    margin-top: 12rem;
   }
 
   a {
@@ -256,4 +256,28 @@ a {
   color: black;
   transform: scale(1.05);
   box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+}
+
+.image-wrapper {
+  position: relative;
+}
+
+.badge {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  padding: 5px 10px;
+  font-size: 12px;
+  font-weight: bold;
+  color: white;
+  border-radius: 4px;
+}
+
+.soldout {
+  background: black;
+}
+
+.sale {
+  background: red;
+  top: 40px;
 }
